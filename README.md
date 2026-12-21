@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Blogpost
 
-## Getting Started
+A minimal Next.js starting point for a blog. The current repository contains the starter home page and static assets, not a working publishing app. There is no post list, editor, database, or sign-in flow in this project.
 
-First, run the development server:
+![Blogpost’s local Next.js starter page with red markers on the starter heading and documentation link.](docs/images/blogpost-starter.png)
 
-```bash
+1. The heading points to `app/page.tsx`, the file to edit when replacing the starter page with a blog.
+2. **Documentation** opens the Next.js guide. Neither the starter navigation nor the deployment button is a blog feature.
+
+*Actual local development screen; the browser used fallback fonts when Google Fonts was not reachable.*
+
+## Run it locally
+
+Use Node.js 20.9+ and npm. No environment file, accounts, or database are required.
+
+```sh
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [localhost:3000](http://localhost:3000). The starter uses Next.js 16, React, TypeScript, Tailwind CSS, and Geist via `next/font`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Where to make changes
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- [`app/page.tsx`](app/page.tsx) defines the home page.
+- [`app/layout.tsx`](app/layout.tsx) defines the shared layout, metadata and font settings.
+- [`app/globals.css`](app/globals.css) contains the global stylesheet.
+- [`public/`](public/) serves static assets.
 
-## Learn More
+To check production output, run `npm run build`; then run `npm start` to serve the build locally.
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+[Next.js documentation](https://nextjs.org/docs) · [Learn Next.js](https://nextjs.org/learn)
