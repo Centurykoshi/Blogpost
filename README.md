@@ -1,5 +1,7 @@
 # Blogpost Writing Journal
 
+**[Open the live writing journal](https://century-writing-journal.vercel.app/)**
+
 Blogpost is a small, local-first writing journal. You can create, edit and delete entries without an account. Entries are private to this browser profile; they are not published, synced or backed up. Clearing site data erases them.
 
 ![Local Writing Journal screenshot with red callouts on the title field, save button, and saved entry.](docs/images/journal-guide.png)
